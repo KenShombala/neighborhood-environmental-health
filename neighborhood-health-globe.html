@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Your Enviro Health</title>
-<meta name="claude:search" content="A photoreal 3D Earth that flies to a US town and shows its air, water, industry, waterways, health and proposed projects in a side dashboard. Meridian, Mississippi has a 45-second guided tour and a narrated two-minute pipeline story that follows the real route and highlights federal report pages. Similar to Google Earth with environmental health data.">
+<title>Neighborhood Environmental Health</title>
+<meta name="claude:search" content="Neighborhood Environmental Health: a photoreal 3D Earth that flies to a US town and shows its air, water, industry, waterways, health and proposed projects in a side dashboard. Meridian, Mississippi has a 45-second guided tour and a narrated two-minute pipeline story that follows the real route and highlights federal report pages. Similar to Google Earth with environmental health data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.135.0/Build/Cesium/Widgets/widgets.css">
@@ -23,6 +23,7 @@ button{cursor:pointer}
 
 /* opening scene */
 #intro{position:fixed;z-index:1;left:max(6vw,20px);top:50%;transform:translateY(-50%);width:min(470px,calc(100vw - 40px));transition:opacity .6s}
+#intro:not(.gone)~#read{visibility:hidden}
 #intro.gone{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
 h1{font:600 clamp(34px,4.4vw,52px)/1.05 var(--cond);margin:0 0 14px;text-wrap:balance}
 #intro p{margin:0 0 22px;color:#d3e0e9;font-size:17px;max-width:40ch}
@@ -151,11 +152,11 @@ label.row input{width:18px;height:18px;margin:0 8px 0 0;accent-color:var(--sea);
 <div id="globe" aria-label="3D Earth. Drag to spin, scroll to zoom."></div>
 
 <main id="intro">
-  <h1>Put in your address. See what’s going on in your county and town.</h1>
-  <p>Fly in from space to where you live, and read the air, water, industry and health around you.</p>
+  <h1>Your Neighborhood Environmental Health</h1>
+  <p>Research the air, water and health where you live.</p>
   <form id="f1"><input id="q1" aria-label="Your address, town or ZIP code" placeholder="Address, town or ZIP code" autocomplete="street-address"><button>Go</button></form>
   <div class="note" id="n1" role="status"></div><div class="picks" id="p1" hidden></div>
-  <div class="try">Or try <button data-q="Flint, MI">Flint, MI</button><button data-q="Meridian, MS">Meridian, MS</button><button data-q="Boulder, CO">Boulder, CO</button><button data-q="Long Beach, CA">Long Beach, CA</button></div>
+  <div class="try">Or start with <button data-q="Meridian, MS">Meridian, MS</button></div>
 </main>
 
 <div id="views" role="group" aria-label="Zoom level" hidden></div>
