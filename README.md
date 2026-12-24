@@ -1,0 +1,34 @@
+# Neighborhood Environmental Health
+
+A photoreal 3D Earth that flies to a US town and shows its environmental health: air, water, industry, natural waterways, health of the people, and proposed projects. The pilot town is Meridian, Mississippi.
+
+## Open it
+
+Download `neighborhood-health-globe.html` and double-click it. It opens in Chrome and needs an internet connection. Search for **Meridian, MS**.
+
+- **Hear the pipeline story, 2 minutes** (green bar, Air quality): a narrated flight along the real Mississippi Crossing pipeline route, then the federal report pages with the key numbers highlighted.
+- **45-second tour** (Water quality): the town's creeks, then the report pages. No voice.
+
+## What is here
+
+| Folder or file | What it is |
+|---|---|
+| `neighborhood-health-globe.html` | The whole app in one file, sound and report pages included. Edit this one. |
+| `narration/` | Recordings, scripts, sentence timings and the scripts that made them (computer voice, Kokoro) |
+| `map-tools/` | The pipeline route as map points, and the scripts that read it from the federal maps and made the satellite pictures |
+| `in-app-copy/` | Builds the copy that runs beside the Claude chat with saved data. `build.py` explains how. |
+
+Most scripts in `map-tools/` and `narration/` were written for one-time use. They still point to temporary folders, so change those paths before running them again.
+
+## Sources
+
+- Final environmental impact statement, FERC, June 26, 2026: [FERC eLibrary 20260626-3002](https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20260626-3002). The PDFs are not stored here because they are large.
+- Company application, June 30, 2025: [FERC eLibrary 20250630-5152](https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20250630-5152)
+- Live data: EPA AirNow, EPA water and facility records, CDC PLACES, US Census, Open-Meteo
+- Satellite pictures in the in-app copy: contains modified Copernicus Sentinel data 2025. Earth picture: NASA Blue Marble. The main file loads Esri World Imagery.
+
+## Good to know
+
+- FERC staff conclude the pipeline's air effects would be minor and within federal limits. Keep that visible in any public version.
+- The "Proposed Pipeline 2028" line drawn through town on the dashboard is an example, not the real route. The real line passes about 2 miles outside the Meridian city limits.
+- Open-Meteo is free for non-commercial use only. Check its terms and Esri's before any commercial launch.
