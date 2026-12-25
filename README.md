@@ -1,4 +1,4 @@
-# Neighborhood Environmental Health
+# Town Environmental Health
 
 A photoreal 3D Earth that flies to a US town and shows its environmental health: air, water, industry, natural waterways, health of the people, and proposed projects. The pilot town is Meridian, Mississippi.
 
