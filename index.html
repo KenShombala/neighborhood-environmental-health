@@ -50,6 +50,11 @@ form button:disabled{opacity:.55}
 .t-goals{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin:10px 0 0;padding:0 0 0 18px;font-weight:600}#t-text p:has(~.t-goals){display:none}.t-goals li::marker{color:#8ff08a}
 
 #intro h1{white-space:nowrap;font-size:min(8vw,52px)}
+#intro p{margin-bottom:16px}
+#figs{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;margin:0 0 22px;padding:0;list-style:none}
+#figs li{max-width:136px;padding-left:12px;border-left:2px solid #86d0ff;font-size:14px;line-height:1.3;color:var(--soft)}
+#figs b{display:block;margin-bottom:3px;font:600 30px/1 var(--cond);color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:640px){.try{margin-top:8px!important}#figs{grid-template-columns:104px 92px 1fr;gap:8px;margin-bottom:16px}#figs li{max-width:none;padding-left:9px;font-size:13px}#figs b{font-size:26px}}
 
 /* results */
 #panel{position:fixed;top:0;right:0;bottom:0;width:var(--w);background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;padding:14px 16px 40px}
@@ -164,7 +169,8 @@ label.row input{width:18px;height:18px;margin:0 8px 0 0;accent-color:var(--sea);
 
 <main id="intro">
   <h1>Town Environmental Health</h1>
-  <p>Live data from 12 public databases for over 32,000 US towns, plus selected pending industrial projects.</p>
+  <p>Live environmental data for any US town.</p>
+  <ul id="figs"><li><b>12</b>public databases, and growing</li><li><b>32,000+</b>towns and communities</li><li><b>13</b>pending or disputed industrial projects</li></ul>
   <form id="f1"><input id="q1" aria-label="Your address, town or ZIP code" placeholder="Address, town or ZIP code" autocomplete="street-address"><button>Go</button></form>
   <div class="note" id="n1" role="status"></div><div class="picks" id="p1" hidden></div>
   <div class="try">Or start with <button data-q="Meridian, MS">Meridian, MS</button></div>
@@ -467,7 +473,7 @@ if(C){
   const air=s.primitives.add(new C.BillboardCollection());air.add({position:new C.Cartesian3(0,0,1),image:ring,width:512,height:512,scale:6.378e6*2*1.2/512,sizeInMeters:true});
   far=()=>{
     viewer.camera.setView({destination:C.Cartesian3.fromDegrees(-100,24,phone()?6e7:4.3e7)});
-    if(phone())viewer.camera.lookDown(.2);else viewer.camera.lookLeft(.27);
+    if(phone())viewer.camera.lookDown(.27);else viewer.camera.lookLeft(.27);
   };far();
   farPose=()=>{ // the same view for the window as it is now
     const c=viewer.camera,keep={destination:c.positionWC.clone(),orientation:{direction:c.directionWC.clone(),up:c.upWC.clone()}};far();
