@@ -14,7 +14,7 @@ Or download `index.html` and double-click it. It opens in Chrome and needs an in
 - **Earth Home**: returns to the opening screen from anywhere.
 - **45-second tour** (Water quality, Details): the town's creeks, then the report pages. No voice.
 - **Explore** (top of a town page): a short captioned tour of the proposed project near that town.
-- **Pictures in the narrated tours**: `PICS` and `SHOTS` in `index.html`. Mississippi Crossing photos are from FERC compliance monitoring reports 20261216-3005 and 20261223-3019. The Pennsylvania, Bears Ears and Arctic Refuge photos are from the U.S. Geological Survey (public domain). Aerials are Esri World Imagery. A picture of a different pipeline says "Example" on screen.
+- **Pictures in the narrated tours**: `PICS` and `SHOTS` in `index.html`. Construction photos are from FERC compliance monitoring reports on the Cumberland Project in Tennessee, built by the same company, Tennessee Gas Pipeline (20250925-3091, 20251110-3028, 20260120-3019, 20260120-3048, 20260225-3013). The Bears Ears and Arctic Refuge photos are from the U.S. Geological Survey (public domain). Aerials are Esri World Imagery. A picture of a different pipeline says "Example" on screen.
 
 ## What is here
 
