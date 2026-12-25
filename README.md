@@ -8,12 +8,12 @@ Website: **https://kenshombala.github.io/neighborhood-environmental-health/**
 
 Or download `index.html` and double-click it. It opens in Chrome and needs an internet connection. Search for **Meridian, MS**.
 
-- **Hear the pipeline story, 2 minutes** (green bar, Air quality): a narrated flight along the real Mississippi Crossing pipeline route, then the federal report pages with the key numbers highlighted.
+- **Pipeline story, 2 minutes** (the Explore button on the Meridian page): a narrated flight along the real Mississippi Crossing pipeline route, then the federal report pages with the key numbers highlighted.
 - **Sierra Club guided tour, 80 seconds** (home screen): a narrated flight around the US, plus a list of 20 projects to explore one by one. Facts come from the Sierra Club's public pages, a court petition, its tax filing and news. It is a selection, pins are approximate, and it is not made or endorsed by the Sierra Club.
-- **Picking a project** opens its town, with the project on top. San Antonio, Texas is built out as a second town.
+- **Picking a project** opens its nearest town. Explore there tells the project story. San Antonio, Texas is built out as a second town.
 - **Earth Home**: returns to the opening screen from anywhere.
 - **45-second tour** (Water quality, Details): the town's creeks, then the report pages. No voice.
-- **Explore** (top of a town page): a short captioned tour of the proposed project near that town. Meridian plays the narrated pipeline story.
+- **Explore** (top of a town page): a short captioned tour of the proposed project near that town.
 - **Pictures in the narrated tours**: `PICS` and `SHOTS` in `index.html`. Mississippi Crossing photos are from FERC compliance monitoring reports 20261216-3005 and 20261223-3019. The Pennsylvania, Bears Ears and Arctic Refuge photos are from the U.S. Geological Survey (public domain). Aerials are Esri World Imagery. A picture of a different pipeline says "Example" on screen.
 
 ## What is here
