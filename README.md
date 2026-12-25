@@ -4,7 +4,9 @@ A photoreal 3D Earth that flies to a US town and shows its environmental health:
 
 ## Open it
 
-Download `neighborhood-health-globe.html` and double-click it. It opens in Chrome and needs an internet connection. Search for **Meridian, MS**.
+Website: **https://kenshombala.github.io/neighborhood-environmental-health/**
+
+Or download `index.html` and double-click it. It opens in Chrome and needs an internet connection. Search for **Meridian, MS**.
 
 - **Hear the pipeline story, 2 minutes** (green bar, Air quality): a narrated flight along the real Mississippi Crossing pipeline route, then the federal report pages with the key numbers highlighted.
 - **Sierra Club guided tour, 80 seconds** (home screen): a narrated flight around the US, plus a list of 20 projects to explore one by one. Facts come from the Sierra Club's public pages, a court petition, its tax filing and news. It is a selection, pins are approximate, and it is not made or endorsed by the Sierra Club.
@@ -15,7 +17,7 @@ Download `neighborhood-health-globe.html` and double-click it. It opens in Chrom
 
 | Folder or file | What it is |
 |---|---|
-| `neighborhood-health-globe.html` | The whole app in one file, sound and report pages included. Edit this one. |
+| `index.html` | The whole app in one file, sound and report pages included. The website shows this file. Edit this one. |
 | `narration/` | Recordings, scripts, sentence timings and the scripts that made them (computer voice, Kokoro) |
 | `map-tools/` | The pipeline route as map points, and the scripts that read it from the federal maps and made the satellite pictures |
 | `in-app-copy/` | Builds the copy that runs beside the Claude chat with saved data. `build.py` explains how. |

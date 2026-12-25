@@ -10,7 +10,7 @@ for f in['earth.jpg','usa.webp','meridian.webp','boulder.webp','flint.webp','lon
 s=json.load(open(D+'/assets/snap.json'))
 c={'meridian':(32.385,-88.69),'boulder':(40.03,-105.25),'flint':(43.02,-83.69),'longbeach':(33.80,-118.16)}
 s['maps']=[{'file':'usa.webp','box':[-126,23.5,-65.5,50.5]}]+[{'file':'wide.webp','box':[-91.95,31.2,-87.4,34.25]}]+[{'file':k+'.webp','box':[round(o-.36,3),round(a-.27,3),round(o+.36,3),round(a+.27,3)]}for k,(a,o)in c.items()]+[{'file':'route.webp','box':[-88.965,32.19,-88.665,32.43]}] # 10 m picture along the pipeline near Meridian
-t=open(D+'/../neighborhood-health-globe.html').read()
+t=open(D+'/../index.html').read()
 assert t.count('<!--PREVIEW-->')==1
 t=t.replace('<!--PREVIEW-->','<script src="preview-data.js"></script>')
 import base64
