@@ -1,6 +1,6 @@
-# Town Environmental Health
+# Town Environment Tracker
 
-A photoreal 3D Earth that flies to a US town and shows its environmental health: air, water, industry, natural waterways, health of the people, and proposed projects. The pilot town is Meridian, Mississippi.
+A photoreal 3D Earth that flies to a US town and shows its environment: air, water, industry, natural waterways, health of the people, and proposed projects. The pilot town is Meridian, Mississippi.
 
 ## Open it
 
