@@ -60,32 +60,28 @@ form button:disabled{opacity:.55}
 /* results */
 #panel{position:fixed;top:0;right:0;bottom:0;width:var(--w);background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;padding:14px 16px 40px}
 #panel form input{height:44px;font-size:16px}
-#place{padding:8px 0 12px}
-#ex{display:flex;gap:8px;margin-top:10px}#ex[hidden],.block[hidden]{display:none}#ex button{min-height:44px;border:1px solid #ffb000;border-radius:4px;background:none;font-size:15px}
+#place{padding:10px 0 8px}#place .n{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+#ex{display:flex;gap:8px;margin-top:8px}#ex[hidden],.block[hidden]{display:none}#ex button{min-height:44px;border:1px solid #ffb000;border-radius:4px;background:none;font-size:15px}
 #ex .go{flex:1;min-width:0;display:flex;align-items:center;gap:9px;padding:0 12px;text-align:left}#ex .go b{flex:none;font:600 18px/1 var(--cond)}#ex .go span{font-size:14px;line-height:1.2;color:var(--soft)}#ex .go:hover{background:#ffb00022}
 #ex .go i{flex:none;border:solid transparent;border-width:6px 0 6px 10px;border-left-color:#ffb000}
 #place h2{font:600 30px/1.05 var(--cond);margin:0}
-#place p{margin:3px 0 0;color:var(--soft);font-size:14px;line-height:1.4}
-.block{margin:0 0 7px;padding:8px 12px 7px;background:#101c28;border:1px solid #ffffff1c;border-radius:6px;transition:border-color .15s,box-shadow .15s}
+#place p{margin:0;color:var(--soft);font-size:14px;line-height:1.4}
+.block{margin:0 0 5px;padding:5px 4px 5px 10px;background:#101c28;border:1px solid #ffffff1c;border-radius:6px;transition:border-color .15s,box-shadow .15s}
 .block.lit{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 18px color-mix(in srgb,var(--c) 38%,transparent)}
 .block header{display:flex;align-items:center;gap:9px}
 .block svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-h3{flex:1;font:600 18px/1.2 var(--cond);margin:0}
+h3{font:600 17px/1.2 var(--cond);margin:0}.sum .dot{width:9px;height:9px;margin-right:6px}.t{flex:1;min-width:0;cursor:pointer}
 h4{font:600 16px/1.3 var(--cond);margin:14px 0 2px}
-.map{min-height:30px;padding:0 12px;border:1px solid var(--c);border-radius:4px;background:none;font-size:14px;font-weight:600;position:relative}
+.map{flex:none;min-height:28px;padding:0 12px;border:1px solid var(--c);border-radius:4px;background:none;font-size:14px;font-weight:600;position:relative}
 .map::after{content:"";position:absolute;inset:-7px}
 .map[aria-pressed=true]{background:var(--c);color:#04101a}#B-ind .map[aria-pressed=true]{color:#fff}
-.mid{display:flex;align-items:center;gap:10px}
-.sum{flex:1;display:flex;align-items:center;gap:12px;margin-top:4px;cursor:pointer;min-height:42px}
-.sum>b{flex:none;font:600 32px/1 var(--cond);font-variant-numeric:tabular-nums}
-.sum strong{display:block;font-size:15px;font-weight:600;line-height:1.25}.sum span{display:block;color:var(--soft);font-size:13px;line-height:1.3}
-.more{display:flex;align-items:center;gap:6px;border:0;background:none;padding:0;min-height:44px;font-size:14px;color:var(--soft)}
-.more::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.sum{font-size:14px;line-height:1.3;color:var(--soft)}.sum[hidden]{display:none}
+.more{flex:none;display:grid;place-items:center;width:34px;height:38px;border:0;background:none;padding:0;color:var(--soft)}.more[hidden]{display:none}
+.more::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
 .more[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 .more:hover{color:#fff}
-.detail{border-top:1px solid var(--line);margin-top:6px;padding-top:10px}
-#B-proj{margin:8px -12px 0;padding:8px 12px 2px;border-width:1px 0 0;border-radius:0;background:none}#B-proj.lit{box-shadow:inset 3px 0 0 var(--c);border-color:var(--line)}#B-proj h4{margin:0}
-.fx{margin:8px -12px 0;padding:0 12px;border-top:1px solid var(--line)}.fx summary{min-height:44px;display:flex;align-items:center;gap:8px;font:600 16px/1.3 var(--cond);cursor:pointer;list-style:none}.fx summary::-webkit-details-marker{display:none}.fx summary::after{content:"";margin-left:auto;margin-right:3px;width:7px;height:7px;border:solid var(--soft);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.fx[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.detail{border-top:1px solid var(--line);margin:5px 8px 0 2px;padding:10px 0 6px}.block:not(.open)>.later{display:none}
+#B-proj,.fx{margin:6px 0 0;padding:12px 8px 6px 2px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none!important}#B-proj>.detail{border:0;margin:0;padding:0}#B-proj h4:first-child{margin-top:6px}
 .fx table{width:100%;border-collapse:collapse;margin-top:6px;font-size:15px}.fx th{font-weight:600;text-align:left}.fx tr:first-child th{color:var(--soft);font-size:13px;font-weight:400}.fx td,.fx th{padding:7px 0 0;vertical-align:top}.fx td+td,.fx th+th,.fx th+td{text-align:right;white-space:nowrap;padding-left:10px}.fx .why td{padding:1px 0 7px;color:var(--soft);font-size:13px;line-height:1.35;border-bottom:1px solid var(--line)}
 .detail .bar i{background:var(--c)}.detail input{accent-color:var(--c)}
 .pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -329,6 +325,7 @@ const icon=p=>`<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 /* Example project. The route is traced from Ken's drawing; nearby facts are from Census 2020, EPA and CDC data, Dec 24, 2026. */
 const PROJECTS=[{"name":"Proposed Pipeline","year":2028,"town":"Meridian","at":{"lat":32.379,"lon":-88.697},"mi":7.72,"route":[[-88.73081,32.42602],[-88.71901,32.40618],[-88.70941,32.39297],[-88.70113,32.37718],[-88.69371,32.36356],[-88.68454,32.35167],[-88.67798,32.33958],[-88.67279,32.33374],[-88.66694,32.32846]],"pop":[0,244,500,774,1064,1389,1741,2099,2455,2795,3147,3534,3897,4212,4501,4813,5148,5494,5854,6222,6579,6953,7344,7734,8106,8461,8796],"hu":[0,121,247,380,524,694,883,1077,1275,1459,1635,1802,1956,2098,2243,2401,2567,2741,2923,3113,3296,3491,3694,3900,4104,4302,4492],"cross":[["SOWASHEE CREEK","Not Supporting",[[-88.68962,32.35826]]]],"sites":[0,2,11,7,24,4],"tracts":6,"asthma":11.0,"county":10.4}];
 
+const dot=c=>`<i class="dot" style="background:${c}"></i>`;
 const CATS=[
 {id:'air',title:'Air quality',color:'#8ff08a',icon:icon('<path d="M3 9h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 17h7a2 2 0 1 1-2 2"/>'),
  async load(p){
@@ -345,6 +342,7 @@ const CATS=[
   return{read,days,model:f.status==='fulfilled'?f.value.current?.us_aqi:null,sites:sites.filter(s=>s.d<50)};
  },
  now:d=>{const t=[...d.read].sort((a,b)=>b.v-a.v)[0];return{t,v:t?t.v:d.model};},
+ line(d){const {v}=this.now(d);return v==null?'No reading right now':dot(aqi(v)[2])+aqi(v)[1];},
  basic(d){const {t,v}=this.now(d);return v==null?['–','No reading right now']:[Math.round(v),`<i class="dot" style="background:${aqi(v)[2]}"></i>${aqi(v)[1]}`,t?`Air quality index, ${esc(t.s.name)}, ${mi(t.s.d)} away`:'Air quality index, model estimate'];},
  html(d){
   const {t:top,v}=this.now(d);if(v==null)return'<p class="sub">No reading is available here at the moment.</p>';
@@ -368,6 +366,7 @@ const CATS=[
   const from=(new Date().getFullYear()-5)+'-01-01',rec=v.status==='fulfilled'?v.value.filter(x=>(x.compl_per_begin_date||'')>=from):null;
   return{s,from:from.slice(0,4),bad:rec&&rec.map(x=>({h:x.is_health_based_ind==='Y',c:String(x.contaminant_code),d:(x.compl_per_begin_date||'').slice(0,7),ok:x.compliance_status_code==='R'})).sort((a,b)=>b.h-a.h||b.d.localeCompare(a.d)),rings:g.status==='fulfilled'?ringsOf(g.value.features?.[0]?.geometry):[],others:around.filter(a=>a.PWSID!==s.PWSID).slice(0,5)};
  },
+ line(d){const n=d&&this.basic(d)[0];return!d?'No public system mapped':n===0||n==='0'?dot('#00e400')+'No health violations':typeof n==='number'||/^\d+$/.test(n)?dot('#ff8a5c')+n+(+n===1?' health violation':' health violations'):'No record found';},
  basic(d){if(!d)return['–','No public system mapped here','Homes here may use private wells'];
   const n=d.bad?.filter(x=>x.h).length;return d.bad?[n,n===1?'Health violation':'Health violations',`Drinking water since ${d.from}, ${esc(nice(d.s.PWS_Name))}`]:['–','Violation records unavailable',esc(nice(d.s.PWS_Name))];},
  html(d){if(!d)return'<p class="sub">EPA maps show no community water system at this spot.</p>';
@@ -386,10 +385,11 @@ const CATS=[
   return FAC.map((f,i)=>({id:f[0],bad:r[i].status==='rejected',more:r[i].value?.exceededTransferLimit,
     list:r[i].status==='fulfilled'?rows(r[i].value).filter(a=>a.latitude).map(a=>({name:a.primary_name,url:a.facility_url,lat:a.latitude,lon:a.longitude,d:miles(p,{lat:a.latitude,lon:a.longitude})})).sort((a,b)=>a.d-b.d):[]}));
  },
+ line(d){const n=this.basic(d)[0];return n==='unknown'?'No answer from the EPA list':`${n} site${n===1?'':'s'} that report${n===1?'s':''} toxic releases`;},
  basic(d){const n=g=>g.bad?'unknown':(g.n??g.list.length);return[n(d[1]),'Sites that report toxic releases',`Within 5 miles, plus ${n(d[0])} Superfund site${n(d[0])===1?'':'s'}`];},
  html(d){
   const it=l=>l.slice(0,3).map(a=>`<li>${link(a.url)?`<a href="${link(a.url)}" target="_blank" rel="noopener">${esc(nice(a.name))}</a>`:esc(nice(a.name))}<span>${mi(a.d)}</span></li>`);
-  return`<p class="sub">Tick the groups to include on the map.</p>`+d.map((g,i)=>`<label class="row"><span><input type="checkbox" data-g="${g.id}" ${FAC[i][2]?'checked':''} ${g.list.length?'':'disabled'}>${FAC[i][1]}</span><b>${g.bad?'unavailable':(g.n??g.list.length).toLocaleString()+(g.more?'+':'')}</b></label>`).join('')+
+  return`<p class="sub">Within 5 miles. Tick the groups to include on the map.</p>`+d.map((g,i)=>`<label class="row"><span><input type="checkbox" data-g="${g.id}" ${FAC[i][2]?'checked':''} ${g.list.length?'':'disabled'}>${FAC[i][1]}</span><b>${g.bad?'unavailable':(g.n??g.list.length).toLocaleString()+(g.more?'+':'')}</b></label>`).join('')+
   li('Nearest Superfund sites',it(d[0].list))+li('Nearest toxic release reporters',it(d[1].list))+
   `<p class="src">Diamonds are Superfund sites. Being listed means a place is tracked or permitted, not that it is harming anyone now. Many are small, such as dry cleaners and gas stations. Source: <a href="https://www.epa.gov/enviro" target="_blank" rel="noopener">EPA Envirofacts</a>.</p>`;},
  plot(d,put){d.forEach((g,i)=>g.list.slice(0,400).forEach(a=>put.point({...a,g:g.id,off:!FAC[i][2],dia:!g.id,tip:`${nice(a.name)} (${FAC[i][1].toLowerCase()})`})));}},
@@ -401,6 +401,7 @@ const CATS=[
   const by={};r.forEach((x,i)=>{for(const f of x.value?.features||[]){const a=f.properties,k=a.assessmentunitidentifier;(by[k]??={name:a.assessmentunitname,ok:a.isimpaired!=='Y',done:a.isassessed==='Y',year:a.reportingcycle,url:a.waterbodyreportlink,why:a.isimpaired==='Y'?Object.keys(CAUSE).filter(c=>a[c]).map(c=>CAUSE[c]):[],lines:[],areas:[]})[i?'areas':'lines'].push(...ringsOf(f.geometry));}});
   return Object.values(by);
  },
+ line(d){const a=d.filter(x=>x.done),b=a.filter(x=>!x.ok).length;return a.length?`${b} of ${a.length} miss state standards`:'None assessed nearby';},
  basic(d){const a=d.filter(x=>x.done),b=a.filter(x=>!x.ok).length;return a.length?[b,`of ${a.length} checked do not meet state standards`,'Creeks, rivers and lakes within 10 miles']:['–','None assessed nearby','Creeks, rivers and lakes within 10 miles'];},
  html(d){const a=d.filter(x=>x.done),it=l=>l.map(x=>`<li>${link(x.url)?`<a href="${link(x.url)}" target="_blank" rel="noopener">${esc(nice(x.name))}</a>`:esc(nice(x.name))}<span>${esc(x.why.slice(0,2).join(', ')||(x.ok?'meets standards':'impaired'))}</span></li>`);
   const b=a.filter(x=>!x.ok),g=a.filter(x=>x.ok);
@@ -420,6 +421,7 @@ const CATS=[
   const as=Object.fromEntries(all.value.map(r=>[r.tractfips,+r.casthma_crudeprev]));
   return{vals,tracts:map.status==='fulfilled'?map.value.features.filter(f=>as[f.properties.GEOID]).map(f=>({name:f.properties.NAME,v:as[f.properties.GEOID],me:f.properties.GEOID===p.tract.GEOID,rings:ringsOf(f.geometry)})):[]};
  },
+ line(d){const a=d?.vals[0];if(!a)return'No CDC estimate here';const v=Math.round(a.v),c=Math.round(a.c);return`${dot(v>c?'#ff8a5c':'#00e400')}${v}% asthma, ${v<c?'below':v>c?'above':'same as'} county average`;},
  basic(d){const a=d?.vals[0];return a?[a.v.toFixed(0)+'%','of adults have asthma',`About ${a.v.toFixed(0)} in every 100 adults ${here?.kind==='address'?'in this neighborhood':'near the center of town'}. County average ${a.c.toFixed(0)}%`]:['–','No CDC estimate here'];},
  html(d){if(!d?.vals.length)return'<p class="sub">CDC has no estimate for this spot.</p>';
   const m=Math.max(...d.vals.flatMap(r=>[r.v,r.c]))*1.15;
@@ -432,9 +434,9 @@ const CATS=[
  async load(p){const w=WORKS.flatMap((x,i)=>i===p.work||x.k!=='land'&&miles(p,x)<35?[i]:[]).sort((a,b)=>(b===p.work)-(a===p.work));return PROJECTS.find(x=>miles(p,x.at)<25)||(w.length?{w}:null);},
  basic(d){if(d?.w){const w=WORKS[d.w[0]],x=SITES[d.w[0]];return x&&d.w.length===1?x.head:[d.w.length,d.w.length>1?'Projects nearby':esc(w.n),esc(d.w.length>1?d.w.map(i=>WORKS[i].n).join(', '):w.st)];}
   return d?['200 mi','Mississippi Crossing pipeline','Being built west and southwest of town, and in court']:['0','None added here yet'];},
- html(d){if(!d)return'';
+ html(d){if(!d)return'<p class="sub">None added here yet.</p>';
   if(d.w)return d.w.map(i=>{const w=WORKS[i],x=SITES[i],row=([t,b,s])=>`<div class="row"><span>${t}</span><b>${b}</b><small>${s}</small></div>`,a=([n,u])=>`<a href="${link(u)}" target="_blank" rel="noopener">${esc(n)}</a>`;
-    return x?`<p class="sub">${x.intro}</p><h4>Could help</h4>${x.help.map(row).join('')}<h4>Could harm</h4>${x.harm.map(row).join('')}<h4>Both sides</h4><p class="sub">${x.sides}</p><p class="src">On the map: both campuses, with a ${x.mi}-mile circle around each. ${x.src.map(a).join(', ')}.</p>`:`<h4>${esc(w.n)}</h4><p class="sub">${esc(w.what)}</p><p class="src">${a(w.src)}. Pin is approximate.</p>`;}).join('');
+    return x?`<h4>${x.head[1]}</h4><p class="sub">${x.head[2]}. ${x.intro}</p><h4>Could help</h4>${x.help.map(row).join('')}<h4>Could harm</h4>${x.harm.map(row).join('')}<h4>Both sides</h4><p class="sub">${x.sides}</p><p class="src">On the map: both campuses, with a ${x.mi}-mile circle around each. ${x.src.map(a).join(', ')}.</p>`:`<h4>${esc(w.n)}</h4><p class="sub">${esc(w.what)}</p><p class="src">${a(w.src)}. Pin is approximate.</p>`;}).join('');
   const w=WORKS.find(w=>miles(d.at,w)<25);
   return`${w?`<h4>${esc(w.n)}</h4><p class="sub">${esc(w.what)}</p><p class="src"><a href="${link(w.src[1])}" target="_blank" rel="noopener">${esc(w.src[0])}</a></p>`:''}<details class="docs try-it"><summary>Try an example route through town</summary><p class="sub">An example for trying out the idea, not a real filed project.</p>
   <div class="pick"><label>Carries<select id="pf"><option value="gas">Natural gas</option><option value="oil">Crude oil</option></select></label><label>Pipe width<select id="pd">${[12,16,24,30,36].map(n=>`<option value="${n}" ${n===24?'selected':''}>${n} in</option>`).join('')}</select></label><label>Pressure<select id="pp">${[600,800,1000,1200,1440].map(n=>`<option value="${n}" ${n===1000?'selected':''}>${n.toLocaleString()} psi</option>`).join('')}</select></label></div>
@@ -513,7 +515,7 @@ if(C){
   hand.setInputAction(()=>{clearTimeout(rest);spin=false;turn=0;pauseTour();},T.LEFT_DOWN);
   addEventListener('pointerup',()=>{if(!here&&!abroad&&!spin&&!calm){clearTimeout(rest);rest=setTimeout(()=>spin=!here&&!abroad,2500);}}); // after a drag, start turning again
   hand.setInputAction(()=>pauseTour(),T.WHEEL);
-  const show=e=>{const o=s.pick(e.endPosition||e.position);if(e.position&&!tour&&o?.id?.work!=null)return openWork(o.id.work);const t=o?.id?.tip,k=o?.id?.cat||null;setHover(k);if(e.position&&k){pin(k,true);$('B-'+k)?.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});}p=e.endPosition||e.position;$('tip').hidden=!t;if(t){$('tip').textContent=t;$('tip').style.left=Math.min(p.x+14,innerWidth-270)+'px';$('tip').style.top=p.y+14+'px';}};
+  const show=e=>{const o=s.pick(e.endPosition||e.position);if(e.position&&!tour&&o?.id?.work!=null)return openWork(o.id.work);const t=o?.id?.tip,k=o?.id?.cat||null;setHover(k);if(e.position&&k){pin(k,true);if(k==='proj')toggle('ind',true);$('B-'+k)?.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});}p=e.endPosition||e.position;$('tip').hidden=!t;if(t){$('tip').textContent=t;$('tip').style.left=Math.min(p.x+14,innerWidth-270)+'px';$('tip').style.top=p.y+14+'px';}};
   hand.setInputAction(show,T.MOUSE_MOVE);hand.setInputAction(show,T.LEFT_CLICK);
 }
 function pose(p,range,pitch,head=0,lift=0){ // aim at p, shifted so it sits clear of the panel
@@ -600,9 +602,10 @@ box.addEventListener('click',e=>{
   const g=e.target.closest('.go-tour');if(g)return startTour(g.dataset.t);
   if(e.target.closest('.map'))return pin(id);
   if(e.target.dataset.q)return search(e.target.dataset.q);
-  if(e.target.closest('.more')||e.target.closest('.sum'))(id!=='proj'||state.proj)&&toggle(id);
+  if(id!=='proj'&&!b.querySelector('.more').hidden&&(e.target.closest('.more')||e.target.closest('.t')))toggle(id);
 });
-function toggle(id,on){const b=$('B-'+id),m=b.querySelector('.more'),d=b.querySelector(':scope>.detail');on??=d.hidden;d.hidden=!on;m.setAttribute('aria-expanded',on);if(on!==pinned.has(id)&&!(id==='proj'&&!state.proj?.w))pin(id,on);if(on)b.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});}
+function toggle(id,on){const b=$('B-'+id),d=b.querySelector(':scope>.detail');on??=d.hidden;d.hidden=!on;b.classList.toggle('open',on);b.querySelector('.more').setAttribute('aria-expanded',on);if(on!==pinned.has(id))pin(id,on);
+  if(id==='ind'&&state.proj?.w){pinned[on?'add':'delete']('proj');paint('proj');}if(on)b.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});}
 box.addEventListener('change',e=>{
   if(e.target.dataset.g){for(const x of feats.ind||[])if(String(x.o.g)===e.target.dataset.g)x.o.off=!e.target.checked;paint('ind');}
   else if(e.target.closest('.pick'))impacts();
@@ -636,7 +639,7 @@ const FUTURE=[{at:{lat:29.46,lon:-98.5242},name:'the two data center gas plants'
   said:'Federal staff project long-term but minor effects on the air, within federal limits. We found no published count of future illness for this station.',
   src:[['Final environmental report','https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20260626-3002'],['EPA on nitrogen dioxide','https://epa.gov/no2-pollution/basic-information-about-no2'],['EPA on fine particles','https://www.epa.gov/pm-pollution/health-and-environmental-effects-particulate-matter-pm'],['EPA on smog','https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution']]}];
 function effects(p){const d=FUTURE.find(x=>miles(p,x.at)<12);if(!d)return'';
-  return`<details class="fx"><summary>Projected effects, next 5 to 10 years</summary><p class="sub">What ${d.name} could add to the air.</p><table><tr><th></th><th>5 years</th><th>10 years</th></tr>${d.rows.map(([n,a,b,w])=>`<tr><th>${n}</th><td>${a}</td><td>${b}</td></tr><tr class="why"><td colspan="3">${w}</td></tr>`).join('')}</table><h4>What has been projected</h4><p class="sub">${d.said}</p><p class="src">An estimate, not a measurement. ${d.from} We multiplied by 5 and 10. ${d.src.map(([n,u])=>`<a href="${link(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')}.</p></details>`;}
+  return`<div class="fx later"><h3>Projected effects, next 5 to 10 years</h3><p class="sub">What ${d.name} could add to the air.</p><table><tr><th></th><th>5 years</th><th>10 years</th></tr>${d.rows.map(([n,a,b,w])=>`<tr><th>${n}</th><td>${a}</td><td>${b}</td></tr><tr class="why"><td colspan="3">${w}</td></tr>`).join('')}</table><h4>What has been projected</h4><p class="sub">${d.said}</p><p class="src">An estimate, not a measurement. ${d.from} We multiplied by 5 and 10. ${d.src.map(([n,u])=>`<a href="${link(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')}.</p></div>`;}
 function docsHtml(p){const d=DOCS.find(x=>miles(p,x.at)<12);if(!d)return'';
   return`<details class="docs"><summary>${DOC_ICON}${d.title||'Documents and reporting'} (${d.list.length})</summary><p class="sub">${d.about}</p><ul>${d.list.map(([n,s,u])=>`<li><a href="${link(u)}" target="_blank" rel="noopener">${DOC_ICON}<span><b>${esc(n)}</b><span>${esc(s)}</span></span></a></li>`).join('')}</ul></details>`;}
 
@@ -917,7 +920,7 @@ async function search(q){
     await arrive(r[0],id,say);
   }catch(e){if(id===run)say('The Census address service did not answer. Please try again in a moment.');}
 }
-const NEW=`<section class="block" id="B-proj" data-id="proj" style="--c:#ffb000"><h4>New projects</h4><div class="mid"><div class="sum wait">Loading…</div><button class="more" aria-expanded="false" hidden>Details</button></div><div class="detail" hidden></div></section>`; // sits inside the industry block
+const NEW=`<section class="block later" id="B-proj" data-id="proj" style="--c:#ffb000"><h3>New projects</h3><div class="sum wait">Loading…</div><div class="detail"></div></section>`; // opens with the industry block
 async function arrive(p,id,say){
   say('Finding its town and county…');
   const get=(l,o)=>areaAt(p,l,o).catch(()=>null);
@@ -928,15 +931,15 @@ async function arrive(p,id,say){
   p.tract=tract;p.county=county;p.town=city||cdp||(newEng?sub:null);here=p;spin=false;say('');
   $('intro').classList.add('gone');$('intro').inert=true;document.body.classList.add('open');document.body.classList.remove('touring');abroad=false;$('work').hidden=$('home').hidden=true;$('panel').hidden=$('views').hidden=false;$('panel').scrollTop=0;
   const town=p.town?.NAME.replace(/ (city|town|village|CDP|borough|township|municipality)$/i,'');
-  $('place').innerHTML=`<h2>${esc(p.kind==='county'&&county?county.NAME:town||county?.NAME||p.label)}</h2><p>${esc([p.kind==='county'?'':county?.NAME,byFips[st]].filter(Boolean).join(', '))}</p><div id="ex" hidden></div>`;
+  $('place').innerHTML=`<div class="n"><h2>${esc(p.kind==='county'&&county?county.NAME:town||county?.NAME||p.label)}</h2><p>${esc([p.kind==='county'?'':county?.NAME,byFips[st]].filter(Boolean).join(', '))}</p></div><div id="ex" hidden></div>`;
   if(viewer){
     viewer.entities.removeAll();zone=null;for(const k in feats)feats[k]=[];if(overlay)overlay.show=true;
     outline(county,'#dfe8ee',1.5,true);outline(p.town,'#ffffff',3.5);
     viewer.entities.add({position:C.Cartesian3.fromDegrees(p.lon,p.lat),point:{pixelSize:12,color:C.Color.WHITE,outlineColor:C.Color.fromCssColorString('#04101a'),outlineWidth:3,heightReference:C.HeightReference.CLAMP_TO_GROUND,disableDepthTestDistance:Infinity}}).tip=p.kind==='address'?p.label:'Center of '+p.label;
   }
   hover=null;pinned.clear();for(const k in state)delete state[k];
-  $('layers').innerHTML=CATS.filter(l=>l.id!=='proj').map(l=>`<section class="block" id="B-${l.id}" data-id="${l.id}" style="--c:${l.color}"><header>${l.icon}<h3>${l.title}</h3><button class="map" aria-pressed="false" aria-label="Keep ${l.title.toLowerCase()} lit on the map">Map</button></header>
-    <div class="mid"><div class="sum wait">Loading…</div><button class="more" aria-expanded="false" hidden>Details</button></div>${l.id==='ind'?NEW:''}${l.id==='ill'?effects(p):''}<div class="detail" hidden></div></section>`).join('');
+  $('layers').innerHTML=CATS.filter(l=>l.id!=='proj').map(l=>`<section class="block" id="B-${l.id}" data-id="${l.id}" style="--c:${l.color}"><header>${l.icon}<div class="t"><h3>${l.title}</h3><div class="sum wait">Loading…</div></div><button class="map" aria-pressed="false" aria-label="Keep ${l.title.toLowerCase()} lit on the map">Map</button><button class="more" aria-expanded="false" aria-label="More about ${l.title.toLowerCase()}" hidden></button></header>
+    <div class="detail" hidden></div>${l.id==='ind'?NEW:''}${l.id==='ill'?effects(p):''}</section>`).join('');
   CATS.forEach(l=>fill(l,p,id));
   goTo(p.kind==='county'?'county':'town',true);
 }
@@ -944,10 +947,10 @@ async function fill(l,p,id){
   const b=$('B-'+l.id),sum=b.querySelector('.sum');sum.className='sum wait';sum.textContent='Loading…';
   try{
     const d=p.saved?p.saved[l.id]:await l.load(p);if(id!==run)return;state[l.id]=d;
-    const [n,a,s]=l.basic(d);sum.className='sum';sum.innerHTML=`<b>${n}</b><div><strong>${a}</strong>${s?`<span>${s}</span>`:''}</div>`;
-    b.querySelector(':scope>.detail').innerHTML=(l.id==='air'&&p.saved?`<p class="sub">Saved reading from ${esc(new Date(PRE.at).toLocaleDateString('en-US',{dateStyle:'medium'}))}. The website shows it live.</p>`:'')+(l.id==='water'&&viewer&&tourFor(p)?'<button class="go-tour story"><i></i>Follow the water, 45-second tour</button>':'')+l.html(d)+(l.id==='proj'?docsHtml(p):'');b.querySelector('.more').hidden=l.id==='proj'&&!d;
+    const s=l.basic(d)[2];sum.className='sum';if(l.line)sum.innerHTML=l.line(d);else sum.hidden=true;
+    b.querySelector(':scope>.detail').innerHTML=(l.id==='air'&&p.saved?`<p class="sub">Saved reading from ${esc(new Date(PRE.at).toLocaleDateString('en-US',{dateStyle:'medium'}))}. The website shows it live.</p>`:'')+(l.id==='water'&&viewer&&tourFor(p)?'<button class="go-tour story"><i></i>Follow the water, 45-second tour</button>':'')+(['air','water','way','ill'].includes(l.id)&&s?`<p class="sub">${s}.</p>`:'')+l.html(d)+(l.id==='proj'?docsHtml(p):'');const m=b.querySelector(':scope>header .more');if(m)m.hidden=false;
     if(viewer){l.plot(d,pen(l));paint(l.id);}
-    if(l.id==='proj'){if(d?.w&&!d.w.some(i=>['data','pipe'].includes(WORKS[i].k)))b.querySelector('h4').textContent='Projects nearby';impacts();explore(d,p);}
+    if(l.id==='proj'){if(d?.w&&!d.w.some(i=>['data','pipe'].includes(WORKS[i].k)))b.querySelector('h3').textContent='Projects nearby';impacts();explore(d,p);}
   }catch(e){if(id!==run)return;console.warn(l.id,e);sum.innerHTML='<div>This source did not answer. <button class="retry">Try again</button></div>';sum.querySelector('button').onclick=e=>{e.stopPropagation();fill(l,p,id);};}
 }
 for(const k of [1,2])$('f'+k).onsubmit=e=>{e.preventDefault();search($('q'+k).value);};
