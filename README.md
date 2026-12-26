@@ -15,6 +15,7 @@ Or download `index.html` and double-click it. It opens in Chrome and needs an in
 - **45-second tour** (Water quality, Details): the town's creeks, then the report pages. No voice.
 - **Explore** (top of a town page): a short tour of the new project near that town. San Antonio's is narrated (74 seconds), with aerial pictures of the two actual sites from Esri World Imagery, November and December 2025. The other towns have captions.
 - **Industry and new projects**: every town's industry block lists the new projects nearby inside its drop-down.
+- **Air quality projections** (Health block, Meridian): a 76-second narrated video. Asthma and smoking from CDC PLACES, tons from the federal report, multiplied by 10 for ten years.
 - **Projected effects, next 5 to 10 years** (Health block, Meridian and San Antonio): yearly amounts from permits or the federal report, multiplied by 5 and 10. It says where no health projection has been published.
 - **Pictures in the narrated tours**: `PICS` and `SHOTS` in `index.html`. Construction photos are from FERC compliance monitoring reports on the Cumberland Project in Tennessee, built by the same company, Tennessee Gas Pipeline (20250925-3091, 20251110-3028, 20260120-3019, 20260120-3048, 20260225-3013). The Bears Ears and Arctic Refuge photos are from the U.S. Geological Survey (public domain). Aerials are Esri World Imagery. A picture of a different pipeline says "Example" on screen.
 

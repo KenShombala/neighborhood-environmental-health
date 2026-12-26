@@ -14,7 +14,7 @@ t=open(D+'/../index.html').read()
 assert t.count('<!--PREVIEW-->')==1
 t=t.replace('<!--PREVIEW-->','<script src="preview-data.js"></script>')
 import base64
-for pat,name in ((r"const NARRATION='data:audio/mpeg;base64,([^']+)'",'narration.mp3'),(r"voice:'data:audio/mpeg;base64,([^']+)'",'sierra.mp3'),(r"audio:'data:audio/mpeg;base64,([^']+)'",'san-antonio.mp3')): # each voice becomes its own file
+for pat,name in ((r"const NARRATION='data:audio/mpeg;base64,([^']+)'",'narration.mp3'),(r"voice:'data:audio/mpeg;base64,([^']+)'",'sierra.mp3'),(r"audio:'data:audio/mpeg;base64,([^']+)'",'san-antonio.mp3'),(r"const PROJECTION='data:audio/mpeg;base64,([^']+)'",'projections.mp3')): # each voice becomes its own file
     m=re.search(pat,t);open(A+'/'+name,'wb').write(base64.b64decode(m[1]));t=t.replace(m[0],m[0].split("'")[0]+"'"+name+"'")
 open(A+'/preview-data.js','w').write('window.PREVIEW='+json.dumps(s,separators=(',',':')).replace('<','\\u003c')+';')
 open(A+'/index.html','w').write(t)
