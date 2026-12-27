@@ -51,6 +51,7 @@ form button:disabled{opacity:.55}
 
 #intro h1{white-space:nowrap;font-size:min(8vw,52px)}
 #intro p{margin-bottom:16px}
+#globe{transition:opacity .4s}#globe.wait,#intro.wait{opacity:0}
 #figs{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;margin:4px 0 24px;padding:0;list-style:none}
 #figs li{max-width:136px;padding-left:12px;border-left:2px solid #86d0ff;font-size:14px;line-height:1.3;color:var(--soft)}
 #figs b{display:block;margin-bottom:3px;font:600 30px/1 var(--cond);color:var(--ink);font-variant-numeric:tabular-nums}
@@ -497,6 +498,25 @@ if(C){
   farPose=()=>{ // the same view for the window as it is now
     const c=viewer.camera,keep={destination:c.positionWC.clone(),orientation:{direction:c.directionWC.clone(),up:c.upWC.clone()}};far();
     const o={destination:c.positionWC.clone(),orientation:{direction:c.directionWC.clone(),up:c.upWC.clone()}};c.setView(keep);return o;};
+  /* opening: open space, then the Earth arrives in three quick beats. A click, a key or the wheel skips it */
+  if(!calm){
+    const V=C.Cartesian3,cam=viewer.camera,end=farPose(),reach=cam.frustum.far,born=performance.now(),run0=run,p=new V(),out=3.4e8/C.Cartesian3.magnitude(end.destination); // just inside the shell of stars
+    const beats=[[0,.8,out,out**.72],[.8,1.6,out**.72,out**.4],[1.6,3,out**.4,1]]; // from second, to second, from distance, to distance (1 = the home view)
+    const reveal=()=>{$('globe').classList.remove('wait');$('intro').classList.remove('wait');};
+    const place=k=>cam.setView({destination:V.multiplyByScalar(end.destination,k,p),orientation:end.orientation}); // k times as far out on the same line, so the Earth grows in place
+    let t0=0;spin=false;$('globe').classList.add('wait');$('intro').classList.add('wait');setTimeout(reveal,6000);
+    const off=s.preRender.addEventListener(()=>{
+      const now=performance.now();
+      if(run!==run0||here||abroad)return done(false);
+      if(!t0){if(!g.tilesLoaded&&now-born<1500)return;t0=now;cam.frustum.far=1e10;$('globe').classList.remove('wait');} // load the sharp Earth first, out of sight
+      const t=(now-t0)/1000,q=beats.find(x=>t<x[1]);if(!q)return done(true);
+      if(t>2)$('intro').classList.remove('wait');
+      const u=(t-q[0])/(q[1]-q[0]),e=u<.5?4*u**3:1-(2-2*u)**3/2;place(q[2]*(q[3]/q[2])**e);
+    });
+    const skip=()=>done(true),kinds=['pointerdown','keydown','wheel'];
+    const done=home=>{off();kinds.forEach(k=>removeEventListener(k,skip,true));if(home){place(1);spin=true;}cam.frustum.far=reach;reveal();};
+    kinds.forEach(k=>addEventListener(k,skip,true));
+  }
   const a=new C.Cartesian3(),b=new C.Cartesian3();let last=performance.now();
   s.preRender.addEventListener(()=>{ // the sun rides over the viewer's shoulder, so the US is never in the dark
     const c=viewer.camera,now=performance.now(),dt=Math.min(100,now-last);last=now;
